@@ -1,4 +1,4 @@
-
+COPYRIGHT INFO
 For more information, please see:
   https://www.slicer.org
 and
